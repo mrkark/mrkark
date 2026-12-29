@@ -10,10 +10,7 @@
   <a href="https://github.com/mrkark"><img src="https://img.shields.io/badge/GITHUB-mrkark-0B1117?style=for-the-badge&amp;logo=github&amp;logoColor=E6F1F5&amp;labelColor=10202B" alt="GitHub"></a>
 </p>
 
-<!-- 01 ABOUT -->
-<p>
-  <img src="assets/hdr-about.svg" alt="01 — cat about.md" width="100%">
-</p>
+## > about
 
 **RU**
 
@@ -38,10 +35,7 @@ Junior-разработчик полного стека из Минска. Ст�
 }
 ```
 
-<!-- 02 STACK -->
-<p>
-  <img src="assets/hdr-stack.svg" alt="02 — ls stack/" width="100%">
-</p>
+## > stack
 
 | Слой | Технологии |
 | :--- | :--- |
@@ -52,10 +46,7 @@ Junior-разработчик полного стека из Минска. Ст�
 | `devops & tools/` | <img src="https://img.shields.io/badge/Docker-101A22?style=flat-square&amp;logo=docker&amp;logoColor=2496ED" alt="Docker"> <img src="https://img.shields.io/badge/Git-101A22?style=flat-square&amp;logo=git&amp;logoColor=F05032" alt="Git"> <img src="https://img.shields.io/badge/GitHub-101A22?style=flat-square&amp;logo=github&amp;logoColor=FFFFFF" alt="GitHub"> <img src="https://img.shields.io/badge/Jenkins-101A22?style=flat-square&amp;logo=jenkins&amp;logoColor=D33833" alt="Jenkins"> <img src="https://img.shields.io/badge/Prometheus-101A22?style=flat-square&amp;logo=prometheus&amp;logoColor=E6522C" alt="Prometheus"> <img src="https://img.shields.io/badge/Grafana-101A22?style=flat-square&amp;logo=grafana&amp;logoColor=F46800" alt="Grafana"> <img src="https://img.shields.io/badge/Linux-101A22?style=flat-square&amp;logo=linux&amp;logoColor=FCC624" alt="Linux"> <img src="https://img.shields.io/badge/Nginx-101A22?style=flat-square&amp;logo=nginx&amp;logoColor=009639" alt="Nginx"> |
 | `also/` | <img src="https://img.shields.io/badge/Unity-101A22?style=flat-square&amp;logo=unity&amp;logoColor=FFFFFF" alt="Unity"> <img src="https://img.shields.io/badge/MediaPipe-101A22?style=flat-square&amp;logo=mediapipe&amp;logoColor=0097A7" alt="MediaPipe"> <img src="https://img.shields.io/badge/OpenCV-101A22?style=flat-square&amp;logo=opencv&amp;logoColor=5C3EE8" alt="OpenCV"> <img src="https://img.shields.io/badge/PyQt6-101A22?style=flat-square&amp;logo=qt&amp;logoColor=41CD52" alt="PyQt6"> <img src="https://img.shields.io/badge/FFmpeg-101A22?style=flat-square&amp;logo=ffmpeg&amp;logoColor=4DC820" alt="FFmpeg"> |
 
-<!-- 03 FEATURED PROJECTS -->
-<p>
-  <img src="assets/hdr-projects.svg" alt="03 — ls projects/ -f" width="100%">
-</p>
+## > projects
 
 <table>
   <tr>
@@ -64,9 +55,9 @@ Junior-разработчик полного стека из Минска. Ст�
       <br><br>
       <a href="https://github.com/mrkark/Graduation_Project"><b>Bunkai Explorer</b></a> <sub><code>01</code></sub>
       <br>
-      <sub>Веб-платформа для изучения 26 ката Шотокан: 3D-додзё на Three.js, пошаговый разбор бункай, AI-захват движений с камеры и MS SQL Server.</sub>
+      <sub>Веб-платформа для изучения 26 ката Шотокан: 3D-додзё и AI-разбор техники по видео, пошаговый бункай и мультикамерный мокап.</sub>
       <br>
-      <sub><i>Interactive 3D Shotokan kata &amp; bunkai platform with AI motion capture.</i></sub>
+      <sub><i>Interactive 3D Shotokan kata &amp; bunkai platform with AI motion capture and video analysis.</i></sub>
       <br><br>
       <sub><code>React</code> · <code>Three.js</code> · <code>Node.js</code> · <code>MS SQL Server</code> · <code>MediaPipe</code></sub>
     </td>
@@ -86,9 +77,22 @@ Junior-разработчик полного стека из Минска. Ст�
   </tr>
   <tr>
     <td width="100%">
-      <a href="https://github.com/mrkark/Site_For_OLALA"><img src="assets/projects/olala.webp" alt="OLALA Вкусная страна — интернет-магазин авторской кондитерской" width="100%"></a>
+      <a href="https://www.sanker.by"><img src="assets/projects/club.webp" alt="Сайт клуба каратэ «Сэнкё» — www.sanker.by" width="100%"></a>
       <br><br>
-      <a href="https://github.com/mrkark/Site_For_OLALA"><b>OLALA · Вкусная страна</b></a> <sub><code>03</code></sub>
+      <a href="https://www.sanker.by"><b>Сэнкё · Клуб каратэ</b></a> <sub><code>03</code> · <a href="https://www.sanker.by">www.sanker.by</a></sub>
+      <br>
+      <sub>Сайт и CMS клуба каратэ JKS «Сэнкё» (Минск): расписание, тренеры, статьи, новости с видео, отзывы, FAQ и стоимость занятий.</sub>
+      <br>
+      <sub><i>Production website &amp; CMS for a JKS karate club in Minsk — schedule, news, pricing, FAQ, SEO and analytics.</i></sub>
+      <br><br>
+      <sub><code>Node.js</code> · <code>Express</code> · <code>MySQL</code> · <code>JWT</code> · <code>Quill</code> · <code>Google Drive API</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
+      <a href="https://github.com/mrkark/Site_For_OLALA"><img src="assets/projects/olala.webp" alt="OLALA Вкусная страна — сайт авторской кондитерской" width="100%"></a>
+      <br><br>
+      <a href="https://github.com/mrkark/Site_For_OLALA"><b>OLALA · Вкусная страна</b></a> <sub><code>04</code></sub>
       <br>
       <sub>Интернет-магазин авторской кондитерской: каталог, конструктор заказа, Telegram-бот и статусы заказов в реальном времени.</sub>
       <br>
@@ -99,9 +103,22 @@ Junior-разработчик полного стека из Минска. Ст�
   </tr>
   <tr>
     <td width="100%">
+      <a href="https://github.com/mrkark/Test_Task_QSolutions"><img src="assets/projects/qsolutions.webp" alt="QSolutions — платформа автоматизации браузера и записи видео" width="100%"></a>
+      <br><br>
+      <a href="https://github.com/mrkark/Test_Task_QSolutions"><b>QSolutions · Video Automation</b></a> <sub><code>05</code></sub>
+      <br>
+      <sub>Платформа автоматизации браузера: Playwright-запись видео с интерактивным зумом, извлечение данных компаний через DeepSeek и shareable HTML5-плеер.</sub>
+      <br>
+      <sub><i>Browser automation platform with Playwright video capture, AI data extraction and a shareable HTML5 player.</i></sub>
+      <br><br>
+      <sub><code>Python</code> · <code>Playwright</code> · <code>Flask</code> · <code>PostgreSQL</code> · <code>FFmpeg</code> · <code>DeepSeek</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
       <a href="https://github.com/mrkark/Test_Task"><img src="assets/projects/kvarta.webp" alt="Кварта — лендинг ремесленной обжарки кофе" width="100%"></a>
       <br><br>
-      <a href="https://github.com/mrkark/Test_Task"><b>Кварта · Coffee Roastery</b></a> <sub><code>04</code></sub>
+      <a href="https://github.com/mrkark/Test_Task"><b>Кварта · Coffee Roastery</b></a> <sub><code>06</code></sub>
       <br>
       <sub>Лендинг обжарки кофе: две реализации от Claude Code и Google Antigravity, Lighthouse 100 / 100 / 100 и честное сравнение.</sub>
       <br>
@@ -112,27 +129,15 @@ Junior-разработчик полного стека из Минска. Ст�
   </tr>
 </table>
 
-<!-- 04 MORE PROJECTS -->
-<p>
-  <img src="assets/hdr-more.svg" alt="04 — ls projects/ --more" width="100%">
-</p>
-
-- **[QSolutions](https://github.com/mrkark/Test_Task_QSolutions)** — платформа автоматизации браузера: запись видео, извлечение данных компаний и AI-агенты.<br>
-  <sub><code>Python</code> · <code>Playwright</code> · <code>Flask</code> · <code>PostgreSQL</code> · <code>FFmpeg</code></sub>
+## > more projects
 
 - **[Motion Capture App](https://github.com/mrkark/Motion_Capture_App)** — AI-захват движений каратэ: MediaPipe Pose/Hands, PyQt6-студия, беспроводные камеры-смартфоны и экспорт 3D-анимаций.<br>
   <sub><code>Python</code> · <code>MediaPipe</code> · <code>PyQt6</code> · <code>Three.js</code></sub>
 
-- **Сайт клуба каратэ «Сэнкё»** <sub>private</sub> — сайт и CMS для спортивного клуба: расписание, статьи, отзывы, админ-панель и интеграция с Google Диском.<br>
-  <sub><code>Node.js</code> · <code>Express</code> · <code>MySQL</code> · <code>JWT</code></sub>
-
 - **[Music Service Reliability](https://github.com/mrkark/Lab4-MusicService)** — исследование надёжности Java-приложения: негативные и граничные тесты, симуляция сбоев, метрики и Jenkins-пайплайн.<br>
   <sub><code>Java</code> · <code>JUnit</code> · <code>Micrometer</code> · <code>Prometheus</code> · <code>Grafana</code> · <code>Jenkins</code></sub>
 
-<!-- 05 ACTIVITY -->
-<p>
-  <img src="assets/hdr-stats.svg" alt="05 — ./stats.sh" width="100%">
-</p>
+## > activity
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mrkark&amp;bg_color=05070A&amp;color=39FF88&amp;line=22D3EE&amp;point=E6F1F5&amp;area=true&amp;area_color=22D3EE&amp;hide_border=false&amp;border_color=1C2B36&amp;custom_title=activity.log" alt="График активности mrkark" width="100%">
