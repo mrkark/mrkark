@@ -1,6 +1,6 @@
 <!-- HERO -->
 <p align="center">
-  <img src="assets/banner.svg" alt="Valery Pyatsko — Junior Full-Stack / Backend Developer" width="100%">
+  <img src="assets/banner.png" alt="Валерий Пятько (Valery Pyatsko) — Junior Full-Stack / Backend Developer" width="100%">
 </p>
 
 <!-- QUICK CONTACTS -->
